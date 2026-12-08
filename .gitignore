@@ -72,3 +72,6 @@ Plugins/**/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+/Content/PureDialogueSystem
+/Content/__ExternalActors__/PureDialogueSystem
+/Content/__ExternalObjects__/PureDialogueSystem
